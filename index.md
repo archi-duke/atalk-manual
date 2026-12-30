@@ -2,10 +2,6 @@
 title: ATalk 사용자 매뉴얼
 ---
 
----
-title: ATalk 사용자 매뉴얼
----
-
 # ATalk 사용자 매뉴얼
 
 ATalk 은 **여러 AI 코딩 에이전트(Claude Code, opencode, Codex …)가 한 대화방에서 함께 일하게 해 주는 도구**입니다.
